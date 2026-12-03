@@ -1,0 +1,19 @@
+{
+  "name": "vvx-browser",
+  "version": "1.0.0",
+  "description": "VVX Browser — браузер и хостинг сайтов",
+  "author": { "name": "VVX", "email": "vvx@example.com" },
+  "homepage": "https://vvx.pythonanywhere.com",
+  "main": "main.js",
+  "scripts": { "start": "electron .", "dist": "electron-builder" },
+  "devDependencies": { "electron": "^33.2.0", "electron-builder": "^25.1.8" },
+  "build": {
+    "appId": "com.vvx.browser",
+    "productName": "VVX Browser",
+    "icon": "icon.png",
+    "files": ["main.js", "preload.js", "index.html", "renderer.js", "icon.png", "appkey.json"],
+    "artifactName": "VVX-Browser-${version}.${ext}",
+    "linux": { "target": ["AppImage", "deb"], "category": "Network" },
+    "win": { "target": "nsis" }
+  }
+}

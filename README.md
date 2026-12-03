@@ -1,4 +1,4 @@
-# VVX Browser
+# VVX Browser(Beta)
 Инструкиця по скачиванию
 
 ## Скачать
